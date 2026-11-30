@@ -10,45 +10,46 @@ Open entry-level jobs and internships in the US, **only at companies with a reco
 ⭐ Star this repo to keep it in your feed. Found a closed role or a wrong entry? [Open an issue](../../issues).
 
 <!-- JOBS:START -->
-**32 open roles** at 24 companies · updated Sun, 29 Nov 2026 21:17 UTC
+**33 open roles** at 22 companies · updated Mon, 30 Nov 2026 09:49 UTC
 
-## New grad & entry-level (22)
+## New grad & entry-level (23)
 
 | Company | Role | Location | Entry-level H-1B filings | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Baylor Scott & White Health** | Multimodality Tech Weekend | Georgetown, TX | [0](https://getfirsthire.com/h1b-sponsor/baylor-scott-and-white-health) | Today | [Apply](https://getfirsthire.com/jobs/184414f399e09550f5b37ad21f2e2ff8c6396d09a8e2bed6735d1ddc46461273) |
-| **University of the Pacific** | Pre-Clinical / Clinical Faculty | Stockton, CA | [No lottery 🎓](https://getfirsthire.com/h1b-sponsor/university-of-the-pacific) | Today | [Apply](https://getfirsthire.com/jobs/23c0e1d6648a0f77c1288880d8c1f8638f1b74d2c88525b32ab98cdbdfbd274f) |
-| **Bank of America** | Financial Solutions Advisor Registration Candidate | Novato, CA | [38](https://getfirsthire.com/h1b-sponsor/bank-of-america-n-a) | Today | [Apply](https://getfirsthire.com/jobs/26d65c26425bcd8a24debe7f5bdd7e4a141443b6b9ace3f7bd7dcd0628b60e21) |
-| **NVIDIA** | ASIC Physical Design and Timing Engineer | Santa Clara, CA | [46](https://getfirsthire.com/h1b-sponsor/nvidia) | Today | [Apply](https://getfirsthire.com/jobs/8139ae784ed2d6e431ccdd0b82ae2733b0d5c3c7dd4e77b36024ceaf5f37ea7a) |
+| **Johnson Controls** | BEST Technical Sales Trainee, Equipment | Manchester, NH | [4](https://getfirsthire.com/h1b-sponsor/johnson-controls) | Today | [Apply](https://getfirsthire.com/jobs/ec68000911d81d16a629939590f71a22ff7f9b339d64dcc55ce443785f85585e) |
+| **Coherent Corp.** | Temp CEB Operator | Sherman, TX | [3](https://getfirsthire.com/h1b-sponsor/coherent) | Today | [Apply](https://getfirsthire.com/jobs/3cf5bf988f700aeb71e837613a2831a44c454e112bb6823d7a3f797419be7e59) |
+| **Bank of America** | Financial Solutions Advisor Registration Candidate | Modesto, CA | [38](https://getfirsthire.com/h1b-sponsor/bank-of-america-n-a) | Today | [Apply](https://getfirsthire.com/jobs/bab627eae4f942a22de7bf96bc9de42c033308ace601851dde25206e09344473) |
+| **HeartCentrix Solutions** | Junior AI Engineer | Dallas-Fort Worth Metroplex | [4](https://getfirsthire.com/h1b-sponsor/heartcentrix-solutions) | Today | [Apply](https://getfirsthire.com/jobs/cfeca1a66668d88533fff6438823d8328538abb6873fdba030cfb7a8dca5ff0b) |
 | **BeaconFire Inc.** | Java Software Engineer | New Jersey, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/5e98f6dcb9822056c5d0519e0e46f88cf01c77be59f72d6363240ef812f1b51a) |
-| **Affirm** | Internal Auditor I (2027 Early Career Program) | New York, NY | [13](https://getfirsthire.com/h1b-sponsor/affirm) | Today | [Apply](https://getfirsthire.com/jobs/2efa7a2fc174f1ca00fb45cb366010f193ef7e476d48f9436b561cdb4c7bea85) |
-| **BeaconFire Inc.** | Generative AI Engineer | New Jersey, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/7352855a0061f21fbfef6aa7a79b9cfaa833a8337c0bf83a558da455d815d16c) |
-| **BeaconFire Inc.** | Artificial Intelligence with Java | New York, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/c2c8b8efd9edeeba296c7b22327c75084dd227cd5be8c045e4ea9b58285d41bd) |
 | **BeaconFire Inc.** | Software Engineer Java | Pennsylvania, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | 1d | [Apply](https://getfirsthire.com/jobs/2c7710383b01dea03acb1199b87dff570c0b09111c8dd532528251a2a93ae4da) |
-| **TikTok** | Backend Software Engineer Graduate (Feed Safety) | Seattle, WA | [86](https://getfirsthire.com/h1b-sponsor/tiktok) | 2d | [Apply](https://getfirsthire.com/jobs/9d9de17b848de7f23cff047042a09374bd42caf64cdd62953c64d1939cbd39a9) |
+| **TikTok** | Backend Software Engineer Graduate (Feed Safety) | Seattle, WA | [86](https://getfirsthire.com/h1b-sponsor/tiktok) | 3d | [Apply](https://getfirsthire.com/jobs/9d9de17b848de7f23cff047042a09374bd42caf64cdd62953c64d1939cbd39a9) |
 | **Cisco** | Software Engineer | Durham, NC | [38](https://getfirsthire.com/h1b-sponsor/cisco-systems) | 3d | [Apply](https://getfirsthire.com/jobs/2ccf1a63d477d819e12b978dfefa8967f484787364ab668490649d0c2c07f86b) |
 | **WeRide** | Software Engineer | San Jose, CA | [15](https://getfirsthire.com/h1b-sponsor/weride) | 4d | [Apply](https://getfirsthire.com/jobs/aee92a112de5e6c6a9adfe7299787f0ed4e1a55dfba8a92abe9337295f1863e9) |
 | **Mass General Brigham** | Data Analyst I | Boston, MA | [1](https://getfirsthire.com/h1b-sponsor/mass-general-brigham) | 4d | [Apply](https://getfirsthire.com/jobs/ba8b57b95fad3c2841abb717cf3611dffba303857128a225e6aadfb990af54a8) |
 | **Veeva Systems** | Associate Software Engineer | Raleigh, NC | [17](https://getfirsthire.com/h1b-sponsor/veeva-systems) | 4d | [Apply](https://getfirsthire.com/jobs/b8dc1e727bd1ea50299d8285bf85d148575b158ad34c564d0d5e62a971d9cfee) |
-| **Stifel Financial Corp.** | Research Associate I, Energy | New York, NY | [4](https://getfirsthire.com/h1b-sponsor/stifel-financial) | 4d | [Apply](https://getfirsthire.com/jobs/cb3627c594620b0e09ceb75a925d45bc4c3fe076945a18746b6d3a0790388e55) |
-| **Lam Research** | Data Analyst 1 | Fremont, CA | [10](https://getfirsthire.com/h1b-sponsor/lam-research) | 4d | [Apply](https://getfirsthire.com/jobs/a1a9b72547ffc077d1f4872f4c08994840c685012aa817efea73b3636e4d4d09) |
-| **KLA** | Import/Export Analyst | Phoenix, AZ | [11](https://getfirsthire.com/h1b-sponsor/kla) | 4d | [Apply](https://getfirsthire.com/jobs/3bc35cf8cc9c7fd081926ebcc7a8082b9b0e5d1e240b70dbc8b938e231123abd) |
+| **Stifel Financial Corp.** | Research Associate I, Energy | New York, NY | [4](https://getfirsthire.com/h1b-sponsor/stifel-financial) | 5d | [Apply](https://getfirsthire.com/jobs/cb3627c594620b0e09ceb75a925d45bc4c3fe076945a18746b6d3a0790388e55) |
+| **FIS** | Strategy & Planning Analyst I, University Program | Jacksonville, FL | [20](https://getfirsthire.com/h1b-sponsor/fis-management-services) | 5d | [Apply](https://getfirsthire.com/jobs/5d179eeeffc7958bb4ab6ce9bc1c45a5e9e903111bb0531dd41fc01c5404b38f) |
+| **Lam Research** | Data Analyst 1 | Fremont, CA | [10](https://getfirsthire.com/h1b-sponsor/lam-research) | 5d | [Apply](https://getfirsthire.com/jobs/a1a9b72547ffc077d1f4872f4c08994840c685012aa817efea73b3636e4d4d09) |
+| **KLA** | Import/Export Analyst | Phoenix, AZ | [11](https://getfirsthire.com/h1b-sponsor/kla) | 5d | [Apply](https://getfirsthire.com/jobs/3bc35cf8cc9c7fd081926ebcc7a8082b9b0e5d1e240b70dbc8b938e231123abd) |
 | **ByteDance** | Site Reliability Graduate (Data Infrastructure) | San Jose, CA | [122](https://getfirsthire.com/h1b-sponsor/bytedance) | 5d | [Apply](https://getfirsthire.com/jobs/325d9036c6f4167f5534feb7106936dff1140b806ff1a2dd2d3e112bfa2bc46f) |
 | **FIS** | Business Analyst I, University Program | Jacksonville, FL | [20](https://getfirsthire.com/h1b-sponsor/fis-management-services) | 5d | [Apply](https://getfirsthire.com/jobs/7a614bc0aabe033fb6aed758d070e0d0b68baa4645d88159db6a2e4a96f030d4) |
 | **Stifel Financial Corp.** | IB Analyst, Consumer | Boston, MA | [4](https://getfirsthire.com/h1b-sponsor/stifel-financial) | 5d | [Apply](https://getfirsthire.com/jobs/0fea37635ae9a6e7e0209f747e66fbb3128060df435ed63565c6aa475a4e16fa) |
+| **KLA** | Associate Financial Analyst | Ann Arbor, MI | [11](https://getfirsthire.com/h1b-sponsor/kla) | 5d | [Apply](https://getfirsthire.com/jobs/5c682ae527cb50edc13052e3c3c971be4a1aab5ae77f7c979dea2e7e02a72e88) |
 | **Micron Technology** | Industrial Engineer | Manassas, VA | [48](https://getfirsthire.com/h1b-sponsor/micron-technology) | 5d | [Apply](https://getfirsthire.com/jobs/5f03dc9f2afcd1a1d947c5d64b0a7c6e9b1aa4419d08d1d06747b77c140cf0ac) |
+| **Micron Technology** | New College Grad Engineer, Manufacturing | Boise, ID | [48](https://getfirsthire.com/h1b-sponsor/micron-technology) | 5d | [Apply](https://getfirsthire.com/jobs/38faa52234bda0c54cd8493b89773392a388eba1c81c5a71c26c3bb75fb131e5) |
+| **Kiewit** | Finance Analyst 1, Water Facilities South | El Paso, TX | [5](https://getfirsthire.com/h1b-sponsor/kiewit) | 6d | [Apply](https://getfirsthire.com/jobs/19cbe88156e24609f895dc46868eec0d0aae7bb1898913b2c27391ae70f8d378) |
 | **ByteDance** | Backend Development Engineer Graduate | San Jose, CA | [122](https://getfirsthire.com/h1b-sponsor/bytedance) | 6d | [Apply](https://getfirsthire.com/jobs/9bc39000e3eb1fbd87096168b4138808c908154629da6b00222ad5b54d493656) |
 
 ## Internships (10)
 
 | Company | Role | Location | Entry-level H-1B filings | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Black & Veatch** | Safety Intern, Field | Manhattan, KS | [17](https://getfirsthire.com/h1b-sponsor/black-and-veatch) | Today | [Apply](https://getfirsthire.com/jobs/45b28c3b5cb78cfaa4e89813e0154c3081ed66d64f1d24f6066a72169d2e7bca) |
-| **Microsoft** | Research Intern, Data Systems | Redmond, WA | [237](https://getfirsthire.com/h1b-sponsor/microsoft) | Today | [Apply](https://getfirsthire.com/jobs/5709bca16c6095132182435a92bb040575bf0ced0f768a591b016b2f925a0748) |
-| **Jacobs** | Civil Engineering Intern, Highways/ Roadways | Appleton, WI | [22](https://getfirsthire.com/h1b-sponsor/jacobs-engineering-group) | Today | [Apply](https://getfirsthire.com/jobs/1bd5eb59fe326f6471f63583a6a8057b80e153584395c4e009b28dcec8d2f009) |
-| **Jacobs** | Civil Engineering Intern (Roadway Design) | Yakima, WA | [22](https://getfirsthire.com/h1b-sponsor/jacobs-engineering-group) | Today | [Apply](https://getfirsthire.com/jobs/f71dfc444bb689053402ac1300b1795266ec7e1f92fa68201d05dd3330d92915) |
-| **Jacobs** | Transportation Intern | Richmond, VA | [22](https://getfirsthire.com/h1b-sponsor/jacobs-engineering-group) | Today | [Apply](https://getfirsthire.com/jobs/f1752dc85c7a0c2e6e785ee8058e8e613c561eb1598029a3ac5b714db3a69e0e) |
-| **Pattern** | Legal Internship | Lehi, UT | [4](https://getfirsthire.com/h1b-sponsor/pattern) | Today | [Apply](https://getfirsthire.com/jobs/62be557ab2adfd13df0446a2692ac010fe8766cf8df89a853cd02f2f4ee06a50) |
+| **Crowe** | Finance and Compliance Intern | Chicago, IL | [22](https://getfirsthire.com/h1b-sponsor/crowe) | Today | [Apply](https://getfirsthire.com/jobs/7acdc9adc79392e3739c355aa628f6ec5cbf8383b31542c4b843cdd912acf252) |
+| **Crowe** | Risk Intern | New York, NY | [22](https://getfirsthire.com/h1b-sponsor/crowe) | Today | [Apply](https://getfirsthire.com/jobs/73387a897a73516cdcdfe5d30d424d23d0a7fd892a8b3eb214819ae7e0170f76) |
+| **Crowe** | Risk Intern | Los Angeles, CA | [22](https://getfirsthire.com/h1b-sponsor/crowe) | Today | [Apply](https://getfirsthire.com/jobs/5c26e3c2b349d06ea899b700a591fb40aa80158be1d4834547979d80497ba857) |
+| **Crowe** | Risk Intern | Dallas, TX | [22](https://getfirsthire.com/h1b-sponsor/crowe) | Today | [Apply](https://getfirsthire.com/jobs/803e6eec39b7fbba3f342850bb1694b1b4426a80b63c6cfadbea3b5ce4511e07) |
+| **Crowe** | Risk Intern | Chicago, IL | [22](https://getfirsthire.com/h1b-sponsor/crowe) | Today | [Apply](https://getfirsthire.com/jobs/cfbb9bb885db563da0aae2f440ca7d3c0686ab24cf77e397459640d16ce9dfa8) |
+| **Trimble Inc.** | Software Engineering Intern | Lake Oswego, OR | [4](https://getfirsthire.com/h1b-sponsor/trimble) | Today | [Apply](https://getfirsthire.com/jobs/0c23ae5ce76efa977383108dfb029ca7754fcea5339d63f2ef8d078beb039478) |
 | **Amazon** | Software Development Engineer Intern | Denver, CO | [1,460](https://getfirsthire.com/h1b-sponsor/amazon-com-services) | Today | [Apply](https://getfirsthire.com/jobs/72c9fc510e2e5408337b1e4d4d930e71ebdfb982d82459f1b4a825cb91e7a67e) |
 | **Copart** | Software Engineering Intern | Dallas, TX | [13](https://getfirsthire.com/h1b-sponsor/copart) | 1d | [Apply](https://getfirsthire.com/jobs/6a4622d5f760bd8248ccc3316a16f2f8f45dda3e74d7de1cc050447dacd76187) |
 | **TikTok USDS Joint Venture** | Software Engineer Intern (Security & Privacy) | San Jose, CA | [14](https://getfirsthire.com/h1b-sponsor/tiktok-usds-joint-venture) | 3d | [Apply](https://getfirsthire.com/jobs/5e53af40e9bc8f5ff6697e801d4979b76daa4141604460575cbdd082a5264d0f) |
