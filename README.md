@@ -10,46 +10,49 @@ Open entry-level jobs and internships in the US, **only at companies with a reco
 ⭐ Star this repo to keep it in your feed. Found a closed role or a wrong entry? [Open an issue](../../issues).
 
 <!-- JOBS:START -->
-**29 open roles** at 21 companies · updated Fri, 18 Dec 2026 18:08 UTC
+**32 open roles** at 24 companies · updated Sat, 19 Dec 2026 06:09 UTC
 
-## New grad & entry-level (25)
+## New grad & entry-level (27)
 
 | Company | Role | Location | Entry-level H-1B filings | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
-| **Medical College of Wisconsin** | Assistant/Associate Professor, Northeast WI | Appleton, WI | [No lottery 🎓](https://getfirsthire.com/h1b-sponsor/medical-college-of-wisconsin) | Today | [Apply](https://getfirsthire.com/jobs/3d369ed442dfee638394d4a389de239f415cc6b529c1bb78cd08513d5f924f02) |
-| **Stanley Black & Decker, Inc.** | Production Assembler | Willard, OH | [4](https://getfirsthire.com/h1b-sponsor/stanley-black-and-decker) | Today | [Apply](https://getfirsthire.com/jobs/c25762e5ed147e51e6a5e2d1e64ca1b71527b37f31303110b2b7826b97eec571) |
-| **Verkada** | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States | [3](https://getfirsthire.com/h1b-sponsor/verkada) | Today | [Apply](https://getfirsthire.com/jobs/3fb4117161b0f86962beacb71b30dd341ffe8a15c3f2083c903c1a9b1d012b69) |
-| **Northwell Health** | Administrative Support Associate | Lake Success, NY | [14](https://getfirsthire.com/h1b-sponsor/northwell-health) | Today | [Apply](https://getfirsthire.com/jobs/405bc14b57dc93e87f290cc51a58c3f291fc497654292a3f337fa5e4edbc2add) |
+| **Cedars-Sinai** | Nursing Assistant | Marina del Rey, CA | [23](https://getfirsthire.com/h1b-sponsor/cedars-sinai-medical-center) | Today | [Apply](https://getfirsthire.com/jobs/43ed30262beb0b6b967072a90ef2a2a5f7cb7d179aaad20292b33349388da64e) |
+| **CHRISTUS Health** | Registered Nurse, ICU Neurology | San Antonio, TX | [7](https://getfirsthire.com/h1b-sponsor/christus-health) | Today | [Apply](https://getfirsthire.com/jobs/bf5925e6c4cee65f4b01b4c182ca764dc402a0bb7494291b30c4b3c9c0fb52ea) |
+| **CHRISTUS Health** | Registered Nurse, ICU Neurology | San Antonio, TX | [7](https://getfirsthire.com/h1b-sponsor/christus-health) | Today | [Apply](https://getfirsthire.com/jobs/49260b69f9ca127cf13c4ec2605657f66265fc0596330b6df6d1ea80a1f420fa) |
+| **CHRISTUS Health** | Registered Nurse, ICU Neurology | San Antonio, TX | [7](https://getfirsthire.com/h1b-sponsor/christus-health) | Today | [Apply](https://getfirsthire.com/jobs/dcb896135614ea1ad7b5c3537cc86ab48227d08e27d12366976a0e752c24f51b) |
+| **Stryker** | Design Engineer, R&D, Mechanical | Portage, MI | [3](https://getfirsthire.com/h1b-sponsor/stryker) | Today | [Apply](https://getfirsthire.com/jobs/46042c586ac4321dec13b4a17889081bb723cc730ba14fed0923ca81aa098c7e) |
+| **CHRISTUS Health** | Registered Nurse, ICU Neurology | San Antonio, TX | [7](https://getfirsthire.com/h1b-sponsor/christus-health) | Today | [Apply](https://getfirsthire.com/jobs/283c5fee9a031f45a897289220981ce37513cb628eec923ec8ba349f3d3e734e) |
+| **University of Houston** | Scholar-in-Residence | Houston, TX | [No lottery 🎓](https://getfirsthire.com/h1b-sponsor/university-of-houston) | Today | [Apply](https://getfirsthire.com/jobs/1c728ecfb9f1df709a879a7e82f87aa9b4b1c809e09ef36dfe1047ee94e1fc7b) |
+| **University of Florida** | Clinical Assistant/Associate Professor | Gainesville, FL | [No lottery 🎓](https://getfirsthire.com/h1b-sponsor/university-of-florida) | Today | [Apply](https://getfirsthire.com/jobs/0385dae39b76f35d9cee0a00f587984fceaef7fb961e88937ce172be2d26a594) |
+| **Cummins Inc.** | Combustion and Emissions Systems Engineer | Seymour, IN | [35](https://getfirsthire.com/h1b-sponsor/cummins) | Today | [Apply](https://getfirsthire.com/jobs/648c67815a6399158720f42e28daa19b0cafb72b8d5bf871eeb1234e6e030116) |
+| **AECOM** | Entry-Level Environmental Engineer | Coral Gables, FL | [25](https://getfirsthire.com/h1b-sponsor/aecom-technical-services) | Today | [Apply](https://getfirsthire.com/jobs/285324d16f5c2b6ee10255991cf3087dfcecfa58568c8174a3486b665e6c19fe) |
+| **Sandisk** | New College Grad, SSD Firmware Engineer | Milpitas, CA | [60](https://getfirsthire.com/h1b-sponsor/sandisk-technologies) | Today | [Apply](https://getfirsthire.com/jobs/c214083907e38f97b2f368361511b114d09ee1885df729cf214ee5d5edfef7d4) |
+| **Goldman Sachs** | Analyst, Project Management | Salt Lake City, UT | [110](https://getfirsthire.com/h1b-sponsor/goldman-sachs) | Today | [Apply](https://getfirsthire.com/jobs/6ef29b20fbe363dd63527d21e642c4ea9f099455f34e43697711eb6efb73c0ca) |
+| **BeaconFire Inc.** | Artificial Intelligence Engineer | Connecticut, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/62c2ace018951015b995e5cdcbf179857349001b9cb5135b39870c79440d9d4a) |
+| **BeaconFire Inc.** | Java Software Engineer L1 | Massachusetts, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/ab114c22f5d6d2f85940068946f4067f783d124129a336fe860cbabd5adc2a7a) |
+| **Northwestern University** | Database Systems Engineer Associate | Chicago, IL | [No lottery 🎓](https://getfirsthire.com/h1b-sponsor/northwestern-university) | Today | [Apply](https://getfirsthire.com/jobs/7d2ff50c715ffb97b03996f29c651971ca0d20c0639c1f7fe4638b3959ce832d) |
+| **Gulfstream Aerospace** | Eng Sched&Tracking Analyst I | Dallas, TX | [3](https://getfirsthire.com/h1b-sponsor/gulfstream-aerospace) | Today | [Apply](https://getfirsthire.com/jobs/bf3322ff152326ecb43b02cc12ae7ef0f5bcfeb68a88a45a4bc1d4b453d24d6e) |
+| **BeaconFire Inc.** | Java Software Engineer | New Jersey, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/409013f0d7dd86414b467aa0aa2896d15a6addf534134d1c765e8dd05868a916) |
 | **Micron Technology** | Supply Management Analyst | Meridian, CA | [48](https://getfirsthire.com/h1b-sponsor/micron-technology) | Today | [Apply](https://getfirsthire.com/jobs/5ad51802b187e02adec1101c594196a31ff24e6c13e260d58512892e15d784ef) |
-| **Micron Technology** | Thermals IC Packaging Engineer | Boise, ID | [48](https://getfirsthire.com/h1b-sponsor/micron-technology) | Today | [Apply](https://getfirsthire.com/jobs/3517246750a6d570fdd6ade38defc3dee36bc6bcd7da7686ff14df948835bf26) |
-| **BeaconFire Inc.** | Java Developer | California, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/0464db45e2c60e50481dd70196e7f3b88d0b465f7868e4c95eb582e162984b26) |
-| **BeaconFire Inc.** | Fulltime Java Specialist | Washington, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/02ec24a780f277cc67bfe67b1f6795616ee01f140184354e6c884477392af4be) |
-| **BeaconFire Inc.** | AI Engineer | New Jersey, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/1475451aa8a6123a44e41a40951cf6155b48cad42c1e22024074076923d2c3ef) |
-| **BeaconFire Inc.** | Back End Developer | New Jersey, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | Today | [Apply](https://getfirsthire.com/jobs/409ed7fcacab163a065bb1c20dc79a255c8c0667b873ebac35f1e4cf4e45606f) |
 | **Micron Technology** | AI Engineer | Boise, ID | [48](https://getfirsthire.com/h1b-sponsor/micron-technology) | Today | [Apply](https://getfirsthire.com/jobs/e3350de2067d7754e7e311ed8f8d42d0b0f085b2a0488423852880fa6355722b) |
 | **NVIDIA** | Software Verification Engineer | Westford, MA | [46](https://getfirsthire.com/h1b-sponsor/nvidia) | Today | [Apply](https://getfirsthire.com/jobs/b347411c8222d2bb2651ea3b73f5e55ed2eecc3f9d230959a3ce09cc1bc0c0cc) |
-| **American Honda Motor Company, Inc.** | Business Systems Analyst | Marysville, OH | [3](https://getfirsthire.com/h1b-sponsor/american-honda-motor) | Today | [Apply](https://getfirsthire.com/jobs/b54adbc4cdb68081c39a87c5444786b426c8c91c91f1a056463b6151b15f0b90) |
-| **Gulfstream Aerospace** | Tech Data Assoc I | Savannah, GA | [3](https://getfirsthire.com/h1b-sponsor/gulfstream-aerospace) | Today | [Apply](https://getfirsthire.com/jobs/3c550fa9c7fdb0bff7b70fa219daaf5207156f07565694dba2773cd0f0702cb6) |
-| **ByteDance** | Site Reliability Graduate (Data Infrastructure) | San Jose, CA | [122](https://getfirsthire.com/h1b-sponsor/bytedance) | Today | [Apply](https://getfirsthire.com/jobs/f7a0a1f064efa624f17566e89880f62de52635e11bbe9982a7cf04699a5ea4c0) |
-| **Cisco** | Business Analyst I (Full Time) United States | San Jose, CA | [38](https://getfirsthire.com/h1b-sponsor/cisco-systems) | 1d | [Apply](https://getfirsthire.com/jobs/520cd571e6e7236de4b6a5110fb7fe9f172e754b777d89551a632291d78df1c1) |
+| **ByteDance** | Site Reliability Graduate (Data Infrastructure) | San Jose, CA | [122](https://getfirsthire.com/h1b-sponsor/bytedance) | 1d | [Apply](https://getfirsthire.com/jobs/f7a0a1f064efa624f17566e89880f62de52635e11bbe9982a7cf04699a5ea4c0) |
+| **Cisco** | Business Analyst I (Full Time) United States | San Jose, CA | [38](https://getfirsthire.com/h1b-sponsor/cisco-systems) | 2d | [Apply](https://getfirsthire.com/jobs/520cd571e6e7236de4b6a5110fb7fe9f172e754b777d89551a632291d78df1c1) |
 | **Baylor Scott & White Health** | Supply Chain Strategic Data Analyst I | Dallas, TX | [0](https://getfirsthire.com/h1b-sponsor/baylor-scott-and-white-health) | 2d | [Apply](https://getfirsthire.com/jobs/65098d9bf340f15165df5152e5b21faf5cf94d4a1e8ed7929fe0bb840d1ab0df) |
 | **NVIDIA** | Systems Software Engineer | Hillsboro, OR | [46](https://getfirsthire.com/h1b-sponsor/nvidia) | 2d | [Apply](https://getfirsthire.com/jobs/ec3f9c5aed58c69ad24ce5c40cc332badeffc66db733da6846657823e4dfabe9) |
-| **Roblox** | [2027] Security Software Engineer | San Mateo, CA | [14](https://getfirsthire.com/h1b-sponsor/roblox) | 2d | [Apply](https://getfirsthire.com/jobs/f42c59a98131118d0653a7e85ef85813df05a45710cc020cdcdc5887fd872537) |
+| **Roblox** | [2027] Security Software Engineer | San Mateo, CA | [14](https://getfirsthire.com/h1b-sponsor/roblox) | 3d | [Apply](https://getfirsthire.com/jobs/f42c59a98131118d0653a7e85ef85813df05a45710cc020cdcdc5887fd872537) |
 | **BeaconFire Inc.** | Software Engineer | North Carolina, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | 3d | [Apply](https://getfirsthire.com/jobs/91e81dec46bd715b3a4cf8e70968e4b8334817be4c0fee5e36821ce1d4ec2de4) |
 | **Akamai Technologies** | Software Engineer | Cambridge, MA | [10](https://getfirsthire.com/h1b-sponsor/akamai-technologies) | 3d | [Apply](https://getfirsthire.com/jobs/e52333ee8177f9790ab08f0842c30bb646fdf0838696d2a906408c92f2e9ced8) |
-| **Adobe** | Software Development Engineer | Seattle, WA | [126](https://getfirsthire.com/h1b-sponsor/adobe) | 3d | [Apply](https://getfirsthire.com/jobs/638e0d2ddd9c59624300f4a0fc84370122ef7c4f42d878c19fe61b9dad81639d) |
-| **BeaconFire Inc.** | Java Software Engineer | New Jersey, United States | [29](https://getfirsthire.com/h1b-sponsor/beaconfire-staffing-solutions) | 6d | [Apply](https://getfirsthire.com/jobs/2d1acb259a4e97330b0ad6b46e5897337f391d54d09de18486fc5f9a99a7c984) |
-| **Intuit** | Software Engineer 1 | Mountain View, CA | [3](https://getfirsthire.com/h1b-sponsor/intuit) | 6d | [Apply](https://getfirsthire.com/jobs/f80f3fcc430c1e7e4c46e1d71f8cd92a74af1bc6ff36c9bc148c03aca1f9b0d9) |
-| **Jefferies** | Software Engineer | New York City Metropolitan Area | [22](https://getfirsthire.com/h1b-sponsor/jefferies) | 6d | [Apply](https://getfirsthire.com/jobs/2a42c29176f4efe453f13d0650b440fe817dc9aef18748615d68912037c5a8ee) |
 
-## Internships (4)
+## Internships (5)
 
 | Company | Role | Location | Entry-level H-1B filings | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| **OpusClip** | Product Manager Intern | Mountain View, CA | [3](https://getfirsthire.com/h1b-sponsor/opusclip) | Today | [Apply](https://getfirsthire.com/jobs/0c21c849864b124e264cf7ef55ecd0cf69a4edca32d1da1e4a57a8d7f7bd7e8d) |
+| **Toyota Research Institute** | Accelerated Science Intern | Los Altos, CA | [0](https://getfirsthire.com/h1b-sponsor/toyota-research-institute) | Today | [Apply](https://getfirsthire.com/jobs/a08d1939c7656cfa2e4fd7a98729ab243aba997874fb66aeb09f65a9ad633aba) |
+| **Duke University** | Clinical Research Intern | Durham, NC | [No lottery 🎓](https://getfirsthire.com/h1b-sponsor/duke-university) | Today | [Apply](https://getfirsthire.com/jobs/a62e7dcfc73f5dc2b2a27de1d0c785ad059f9e8b6f8be79bd4fd477eebf5cf0f) |
 | **Copart** | Software Engineer Intern | Dallas, TX | [13](https://getfirsthire.com/h1b-sponsor/copart) | Today | [Apply](https://getfirsthire.com/jobs/23ef2a2454586d170628ad2387b132a28255cf4965090ef6a54f72b7dadee341) |
-| **S&ME** | 2027 Spark Summer Intern | Columbus, Ohio Metropolitan Area | [3](https://getfirsthire.com/h1b-sponsor/s-and-me) | Today | [Apply](https://getfirsthire.com/jobs/74b04cd0f5ae7accd3959109b9a9bcfd925f8730b6b88116b578a3e600470adf) |
-| **Waymo** | 2027 Summer Intern, MS/PhD, Semantics | Mountain View, CA | [6](https://getfirsthire.com/h1b-sponsor/waymo) | Today | [Apply](https://getfirsthire.com/jobs/a8f6b550579df9601b602722026976d14369a07dcf32381fb9a4fad246a5e5f4) |
-| **Palantir Technologies** | Software Engineer, Internship | Palo Alto, CA | [53](https://getfirsthire.com/h1b-sponsor/palantir-technologies) | 1d | [Apply](https://getfirsthire.com/jobs/2c9c4b83cf20ed9457d527ceb983efe724fde64fc172d2f8aaa592be6359493f) |
+| **Palantir Technologies** | Software Engineer, Internship | Palo Alto, CA | [53](https://getfirsthire.com/h1b-sponsor/palantir-technologies) | 2d | [Apply](https://getfirsthire.com/jobs/2c9c4b83cf20ed9457d527ceb983efe724fde64fc172d2f8aaa592be6359493f) |
 
 <sub>H-1B counts: certified Labor Condition Applications at the entry-level wage (Level I) for new hires, Oct 2025 - Jun 2026, from the U.S. Department of Labor, OFLC LCA disclosure data. A filing record is not a promise to sponsor; confirm with the recruiter.</sub>
 <!-- JOBS:END -->
